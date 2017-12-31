@@ -1,0 +1,1 @@
+Welcome to the wiki for Walt's Homestead Manager. Here you will find information about how to use features included in the application.
